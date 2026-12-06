@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NavBar Reverse</string>
+    <string name="module_description">Swaps the back and recent apps navigation buttons.</string>
+    <string name="module_instructions">Enable this module for System UI in your Xposed manager, then restart System UI or reboot. Back and recent buttons will swap positions.</string>
+</resources>
